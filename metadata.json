@@ -1,0 +1,6 @@
+{
+  "name": "RepoLaunch Studio",
+  "description": "AI-powered GitHub project idea, architecture, and README generator studio for builders launching standout repositories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
